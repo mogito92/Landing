@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Filippo Severi — Quick Links</title>
+
+  <meta name="theme-color" content="#0a0a0a" />
+  <style>
+    :root{
+      --bg:#070707;
+      --panel:#0d0d0d;
+      --panel2:#0a0a0a;
+      --gold:#d6b46a;
+      --gold2:#b9964f;
+      --txt:#f4efe3;
+      --muted:rgba(244,239,227,.72);
+      --line:rgba(214,180,106,.28);
+      --shadow:0 22px 70px rgba(0,0,0,.65);
+      --radius:18px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      min-height:100vh;
+      display:grid;
+      place-items:center;
+      background:
+        radial-gradient(900px 650px at 50% -15%, #1a1a1a 0%, var(--bg) 62%),
+        radial-gradient(700px 480px at 10% 110%, rgba(214,180,106,.12) 0%, transparent 60%),
+        radial-gradient(700px 480px at 90% 110%, rgba(214,180,106,.10) 0%, transparent 62%);
+      color:var(--txt);
+      font:16px/1.45 ui-serif, Georgia, "Times New Roman", serif;
+      letter-spacing:.01em;
+    }
+    .card{
+      width:min(560px, 92vw);
+      padding:30px 20px 18px;
+      border-radius:var(--radius);
+      border:1px solid rgba(214,180,106,.22);
+      background:
+        linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,0) 40%),
+        linear-gradient(180deg, var(--panel), var(--panel2));
+      box-shadow:var(--shadow);
+      position:relative;
+      overflow:hidden;
+    }
+    .card:before{
+      content:"";
+      position:absolute;
+      inset:-2px;
+      background:radial-gradient(600px 140px at 50% 0%, rgba(214,180,106,.22), transparent 65%);
+      pointer-events:none;
+    }
+    header{position:relative}
+    .name{
+      margin:0;
+      font-size:26px;
+      letter-spacing:.08em;
+      text-transform:uppercase;
+    }
+    .sub{
+      margin:6px 0 18px;
+      color:var(--muted);
+      font-size:14px;
+    }
+    .divider{
+      height:1px;
+      background:linear-gradient(90deg, transparent, var(--line), transparent);
+      margin:14px 0 14px;
+    }
+    .list{
+      display:grid;
+      gap:10px;
+      position:relative;
+    }
+    a.item, button.item{
+      appearance:none;
+      border:1px solid rgba(214,180,106,.22);
+      background:rgba(214,180,106,.06);
+      color:var(--txt);
+      text-decoration:none;
+      border-radius:14px;
+      padding:14px 14px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:14px;
+      cursor:pointer;
+      transition:transform .08s ease, background .18s ease, border-color .18s ease;
+    }
+    a.item:hover, button.item:hover{
+      background:rgba(214,180,106,.12);
+      border-color:rgba(214,180,106,.34);
+      transform:translateY(-1px);
+    }
+    .label{
+      display:flex;
+      flex-direction:column;
+      gap:3px;
+      min-width:0;
+    }
+    .label strong{
+      font-weight:600;
+      letter-spacing:.02em;
+    }
+    .label small{
+      color:var(--muted);
+      font-size:13px;
+      overflow:hidden;
+      text-overflow:ellipsis;
+      white-space:nowrap;
+      max-width:42ch;
+    }
+    .arrow{
+      color:rgba(214,180,106,.9);
+      font-size:14px;
+      letter-spacing:.08em;
+      flex:0 0 auto;
+    }
+    footer{
+      margin-top:14px;
+      color:rgba(244,239,227,.55);
+      font-size:12px;
+      text-align:center;
+      position:relative;
+    }
+    .pill{
+      display:inline-block;
+      padding:6px 10px;
+      border:1px solid rgba(214,180,106,.18);
+      background:rgba(214,180,106,.05);
+      border-radius:999px;
+      margin-top:10px;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="card" role="main">
+    <header>
+      <h1 class="name">Filippo Severi</h1>
+      <p class="sub">Direct contact & useful links</p>
+    </header>
+
+    <div class="divider"></div>
+
+    <section class="list" aria-label="Quick links">
+      <!-- WEBSITE -->
+      <a class="item" href="https://www.moghito.com" target="_blank" rel="noopener">
+        <span class="label">
+          <strong>Website</strong>
+          <small>www.moghito.com</small>
+        </span>
+        <span class="arrow">?</span>
+      </a>
+
+      <!-- WHATSAPP (prefilled message) -->
+      <a class="item"
+         href="https://wa.me/393209722464?text=Good%20evening%20Mr.%20Severi%2C%20I%E2%80%99m%20contacting%20you%20regarding%20%5Bbrief%20reason%5D.%20Could%20you%20please%20share%20a%20few%20details%3F%20Name%3A%20%5B%5D%20%E2%80%94%20Dates%3A%20%5B%5D%20%E2%80%94%20Reference%2FVilla%3A%20%5B%5D.%20Thank%20you."
+         target="_blank" rel="noopener">
+        <span class="label">
+          <strong>WhatsApp</strong>
+          <small>Message Filippo (pre-filled)</small>
+        </span>
+        <span class="arrow">?</span>
+      </a>
+
+      <!-- EMAIL (prefilled subject/body) -->
+      <a class="item"
+         href="mailto:filiseve@gmail.com?subject=Hello%20Filippo%20%E2%80%94%20information%20request&body=Good%20evening%20Mr.%20Severi%2C%0D%0A%0D%0AI%E2%80%99m%20contacting%20you%20regarding%20%5Bbrief%20reason%5D.%20Could%20you%20please%20advise%20on%20the%20next%20steps%3F%0D%0A%0D%0AName%3A%20%5B%5D%0D%0ADates%3A%20%5B%5D%0D%0AReference%2FVilla%3A%20%5B%5D%0D%0A%0D%0AThank%20you%2C%0D%0A%5BYour%20name%5D"
+         target="_blank" rel="noopener">
+        <span class="label">
+          <strong>Email</strong>
+          <small>filiseve@gmail.com (pre-filled)</small>
+        </span>
+        <span class="arrow">?</span>
+      </a>
+
+      <!-- BOOKING (demo links) -->
+      <a class="item" href="https://mogito92.github.io/LaChef/Class.html" target="_blank" rel="noopener">
+        <span class="label">
+          <strong>Booking</strong>
+          <small>Demo: Cooking Class / Private Chef</small>
+        </span>
+        <span class="arrow">?</span>
+      </a>
+
+      <!-- LEAVE A REVIEW (Google direct link you provided) -->
+      <a class="item"
+         href="https://search.google.com/local/writereview?placeid=ChIJpzukf4iD1RIRVNHJPDQbtuc"
+         target="_blank" rel="noopener">
+        <span class="label">
+          <strong>Leave a review</strong>
+          <small>Google review link</small>
+        </span>
+        <span class="arrow">?</span>
+      </a>
+
+      <!-- ADD CONTACT (vCard download) -->
+      <a class="item" href="#" id="addContact">
+        <span class="label">
+          <strong>Add contact</strong>
+          <small>Filippo Severi • +39 320 972 2464</small>
+        </span>
+        <span class="arrow">?</span>
+      </a>
+    </section>
+
+    <footer>
+      <div class="pill">Tap a link to open</div>
+    </footer>
+  </main>
+
+  <script>
+    // vCard download (works on iOS/Android; some browsers show "Open with Contacts")
+    (function(){
+      const vcard =
+`BEGIN:VCARD
+VERSION:3.0
+N:Severi;Filippo;;;
+FN:Filippo Severi
+TEL;TYPE=CELL:+393209722464
+EMAIL;TYPE=INTERNET:filiseve@gmail.com
+URL:https://www.moghito.com
+END:VCARD`;
+      const blob = new Blob([vcard], { type: "text/vcard;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+
+      const a = document.getElementById("addContact");
+      a.setAttribute("href", url);
+      a.setAttribute("download", "Filippo_Severi.vcf");
+      a.addEventListener("click", () => {
+        // revoke later to allow download to start
+        setTimeout(() => URL.revokeObjectURL(url), 8000);
+      });
+    })();
+  </script>
+</body>
+</html>
